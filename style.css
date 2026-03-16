@@ -1,0 +1,242 @@
+#navbar {
+    background-color: #2E2EFF ;
+    color: white;
+    height:40px ;
+    border: 1px solid black;
+    box-shadow: 10px 5px 5px grey;
+    flex-wrap: nowrap;
+}
+.name{
+    padding: 5px;
+}
+ .elements{
+    margin-left: 150px;
+    padding-left: 30px;
+    color: white;
+   text-decoration: none;
+ }
+ main{
+flex:1;
+}
+ #h1 {
+    color: white;
+    text-align: center;
+ }
+ #block{
+    height: 400px;
+    background-image:url(WhatsApp\ Image\ 2026-03-17\ at\ 12.13.59\ AM.jpeg) ;
+    background-size: 100%;
+    z-index: 1;
+ }
+ #input{
+     width: 700px;
+    height: 40px;
+    background-color: white;
+    color: gray;
+    flex-direction: row;
+    margin-left: 200px;
+    border-radius: 10px;
+ }
+ #button {
+    height: 40px;
+    width: 80px;
+    margin-left: 10;
+    background-color: rgb(45, 45, 198);
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+ }
+body{
+margin:0;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+footer{
+color:grey;
+text-align:center;
+padding:10px;
+background: grey;
+box-shadow: 10px 5px 5px black;
+}
+ #end {
+    color: white;
+ }
+ #boxes{
+    display: flex;
+   flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    align-content: space-around;
+    gap: 50px;
+ }
+ #div1{
+    height: 150px;
+    width: 200px;
+     background-image:url(WhatsApp\ Image\ 2026-03-17\ at\ 12.56.20\ AM.jpeg) ;
+     background-size: cover;
+     border: 2px solid black;
+ }
+  #div2{
+    height: 150px;
+    width: 200px;
+     background-image:url(WhatsApp\ Image\ 2026-03-17\ at\ 12.56.50\ AM.jpeg) ;
+     background-size: cover;
+     border: 2px solid black;
+ }
+  #div3{
+    height: 150px;
+    width: 200px;
+     background-image:url(WhatsApp\ Image\ 2026-03-17\ at\ 12.57.23\ AM.jpeg) ;
+     background-size: cover;
+     border: 2px solid black;
+ }
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#part {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-header h1 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group input::placeholder {
+    color: #aaa;
+}
+
+.forgot-password {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.forgot-password a {
+    color: #667eea;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.forgot-password a:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+.login-button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.login-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.login-button:active {
+    transform: translateY(0);
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 24px;
+    color: #666;
+    font-size: 14px;
+}
+
+.signup-link a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.signup-link a:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 30px 24px;
+    }
+
+    .login-header h1 {
+        font-size: 24px;
+    }
+
+    .form-group input {
+        padding: 10px 14px;
+    }
+
+    .login-button {
+        padding: 12px;
+        font-size: 15px;
+    }
+}
